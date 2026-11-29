@@ -1,0 +1,6 @@
+{
+  "name": "成語勇者傳 — 小學生成語學習RPG",
+  "description": "專為小一至小六學生設計的RPG成語闖關冒險遊戲，按年級與成語類別挑戰怪獸、贏取神兵武器，並自動收錄成語至個人字詞庫。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
